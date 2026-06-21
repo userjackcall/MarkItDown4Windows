@@ -1,0 +1,16 @@
+# Build artifacts
+build/
+*.spec
+
+# Temp files
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Large binary files already in dist are tracked,
+# but any future build artifacts should be ignored
