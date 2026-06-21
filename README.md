@@ -20,6 +20,8 @@
 
 ### GUI 介面（推薦）
 
+![MarkItDown GUI](PixPin_2026-06-21_16-15-38.png)
+
 雙擊 `MarkItDown.exe`：
 
 1. 按 **Browse...** 選取欲轉檔案
